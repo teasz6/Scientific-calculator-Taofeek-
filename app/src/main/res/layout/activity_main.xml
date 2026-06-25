@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#F5F5F5"
+    tools:context="com.eunice.ScientificCalculator.MainActivity">
+
+    <EditText
+        android:id="@+id/displayEditText"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@null"
+        android:gravity="bottom|end"
+        android:hint="0"
+        android:importantForAutofill="no"
+        android:inputType="textNoSuggestions"
+        android:padding="16dp"
+        android:textColor="#212121"
+        android:textSize="48sp" />
+
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:padding="16dp"
+        android:textColor="#757575"
+        android:textSize="32sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="#E0E0E0"
+        android:layout_marginBottom="12dp"/>
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+        <TableRow android:layout_marginBottom="6dp">
+            <Button android:text="sin" android:onClick="scientificClickAction" android:backgroundTint="#E1F5FE" android:textColor="#0288D1" android:textSize="18sp" android:minHeight="70dp" android:layout_margin="2dp"/>
+            <Button android:text="cos" android:onClick="scientificClickAction" android:backgroundTint="#E1F5FE" android:textColor="#0288D1" android:textSize="18sp" android:minHeight="70dp" android:layout_margin="2dp"/>
+            <Button android:text="tan" android:onClick="scientificClickAction" android:backgroundTint="#E1F5FE" android:textColor="#0288D1" android:textSize="18sp" android:minHeight="70dp" android:layout_margin="2dp"/>
+            <Button android:text="ln" android:onClick="scientificClickAction" android:backgroundTint="#E1F5FE" android:textColor="#0288D1" android:textSize="18sp" android:minHeight="70dp" android:layout_margin="2dp"/>
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="6dp">
+            <Button android:text="C" android:onClick="clearClick" android:backgroundTint="#FFEBEE" android:textColor="#D32F2F" android:textSize="22sp" android:textStyle="bold" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="(" android:onClick="buttonClickAction" android:backgroundTint="#EEEEEE" android:textColor="#212121" android:textSize="22sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text=")" android:onClick="buttonClickAction" android:backgroundTint="#EEEEEE" android:textColor="#212121" android:textSize="22sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="/" android:onClick="buttonClickAction" android:backgroundTint="#E8F5E9" android:textColor="#388E3C" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="6dp">
+            <Button android:text="7" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="8" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="9" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="*" android:onClick="buttonClickAction" android:backgroundTint="#E8F5E9" android:textColor="#388E3C" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="6dp">
+            <Button android:text="4" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="5" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="6" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="-" android:onClick="buttonClickAction" android:backgroundTint="#E8F5E9" android:textColor="#388E3C" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="6dp">
+            <Button android:text="1" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="2" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="3" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="+" android:onClick="buttonClickAction" android:backgroundTint="#E8F5E9" android:textColor="#388E3C" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+        </TableRow>
+
+        <TableRow>
+            <Button android:text="0" android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:layout_span="2" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="." android:onClick="buttonClickAction" android:backgroundTint="#FFFFFF" android:textColor="#212121" android:textSize="24sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+            <Button android:text="=" android:onClick="equalClick" android:backgroundTint="#388E3C" android:textColor="#FFFFFF" android:textSize="26sp" android:minHeight="75dp" android:layout_margin="2dp"/>
+        </TableRow>
+    </TableLayout>
+</LinearLayout>
